@@ -1,0 +1,348 @@
+{
+  "@@locale": "en",
+  "appName": "Missiora",
+  "tagline": "Your missions, with or without a network.",
+  "signInTitle": "Sign in",
+  "username": "User name",
+  "password": "Password",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "signIn": "Sign in",
+  "fieldRequired": "Fill in this field.",
+  "badCredentials": "The user name or password is not right.",
+  "signInOffline": "No connection. The first sign-in needs a network.",
+  "serverBusy": "The server is not available. Try again in a moment.",
+  "sessionExpired": "Your session has ended. Sign in again: work saved on this phone will then be sent.",
+  "mockAccounts": "Mock server. Pick a role to fill in the form.",
+  "roleDriver": "Driver",
+  "rolePicker": "Order picker",
+  "roleHotel": "Hotel team",
+  "tabMissions": "Missions",
+  "tabMap": "Map",
+  "tabPicking": "Picking",
+  "tabRooms": "Rooms",
+  "tabScan": "Scan",
+  "tabMore": "More",
+  "filterOpen": "To do",
+  "filterDone": "History",
+  "nowSection": "Now",
+  "nextSection": "Next",
+  "emptyOpenTitle": "Nothing to do right now",
+  "emptyOpenBody": "New missions appear here as soon as the dispatcher sends them.",
+  "emptyDoneTitle": "No finished mission yet",
+  "emptyDoneBody": "Missions you complete, and those moved to someone else, are kept here.",
+  "loadErrorTitle": "The missions could not be opened",
+  "loadErrorBody": "Your work is still on this phone. Try again.",
+  "tryAgain": "Try again",
+  "statusAssigned": "To accept",
+  "statusAccepted": "Accepted",
+  "statusInProgress": "In progress",
+  "statusIssue": "Problem reported",
+  "statusCompleted": "Completed",
+  "statusCancelled": "Cancelled",
+  "statusReassigned": "Given to someone else",
+  "priorityLow": "Low priority",
+  "priorityNormal": "Normal priority",
+  "priorityHigh": "High priority",
+  "priorityUrgent": "Urgent",
+  "late": "Late",
+  "newBadge": "New",
+  "accept": "Accept mission",
+  "start": "Start mission",
+  "resume": "Resume mission",
+  "scanCodes": "Scan codes",
+  "addProof": "Add proof and complete",
+  "complete": "Complete mission",
+  "reportProblem": "Report a problem",
+  "open": "Open",
+  "close": "Close",
+  "cancel": "Cancel",
+  "back": "Back",
+  "instructions": "Instructions",
+  "contact": "Contact",
+  "call": "Call",
+  "navigate": "Directions",
+  "cannotOpen": "No app on this phone can open this.",
+  "itemsToScan": "To scan",
+  "scannedOf": "{done} of {total} scanned",
+  "@scannedOf": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "quantityOf": "Qty {n}",
+  "@quantityOf": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "missionGone": "This mission is no longer on this phone.",
+  "issueTitle": "What is the problem?",
+  "issueNobodyThere": "Nobody there",
+  "issueWrongAddress": "Wrong address or place",
+  "issueDamaged": "Damaged goods",
+  "issueMissingItem": "Something is missing",
+  "issueNoAccess": "No access",
+  "issueOther": "Something else",
+  "issueNote": "Note for the dispatcher (optional)",
+  "issueSend": "Send report",
+  "scanTitle": "Scan a code",
+  "scanHint": "Hold the code inside the frame.",
+  "scanOfflineOk": "Codes are checked on this phone, even offline.",
+  "torch": "Light",
+  "typeCode": "Type the code",
+  "codeField": "Code under the QR",
+  "checkCode": "Check code",
+  "scanOk": "{label}: correct code",
+  "@scanOk": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "scanAlready": "{label}: already scanned",
+  "@scanAlready": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "scanOther": "This code belongs to {code}.",
+  "@scanOther": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "scanUnknown": "This code is not expected. Check the label and scan again.",
+  "scanStartFirst": "Start {code} before you scan its codes.",
+  "@scanStartFirst": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "scanAllDone": "All codes scanned",
+  "cameraDeniedTitle": "The camera is not allowed",
+  "cameraDeniedBody": "Allow the camera in the phone settings, or type the code.",
+  "cameraErrorTitle": "The camera did not start",
+  "cameraErrorBody": "Close other apps that use it, or type the code.",
+  "openSettings": "Open settings",
+  "proofTitle": "Proof of execution",
+  "proofPhoto": "Photo",
+  "proofTakePhoto": "Take a photo",
+  "proofRetake": "Take another photo",
+  "proofPhotoFailed": "The photo could not be taken. Check that the camera is allowed.",
+  "proofSignature": "Signature",
+  "proofSignHere": "Sign here",
+  "proofClear": "Clear signature",
+  "proofSignedBy": "Name of the person who signs",
+  "proofPlaceTime": "Place and time",
+  "proofLocating": "Looking for your position…",
+  "proofPosition": "{lat}, {lng}, within {metres} m",
+  "@proofPosition": {
+    "placeholders": {
+      "lat": {
+        "type": "String"
+      },
+      "lng": {
+        "type": "String"
+      },
+      "metres": {
+        "type": "String"
+      }
+    }
+  },
+  "proofNoPosition": "Position not available. The proof will be sent without it.",
+  "proofAllowPosition": "Allow position",
+  "proofMissing": "Still needed: {items}",
+  "@proofMissing": {
+    "placeholders": {
+      "items": {
+        "type": "String"
+      }
+    }
+  },
+  "proofSubmit": "Complete mission",
+  "doneTitle": "Mission completed",
+  "doneStamp": "DONE",
+  "doneSaved": "Saved on this phone. It will be sent when the network returns.",
+  "doneSent": "The dispatcher has received it.",
+  "doneNext": "Back to missions",
+  "offlineStrip": "Offline. Your work is saved on this phone.",
+  "busyStrip": "The server is not available. Trying again by itself.",
+  "decisionStrip": "A mission needs your decision.",
+  "syncTitle": "Synchronization",
+  "syncNow": "Synchronize now",
+  "syncUpToDate": "Everything is sent",
+  "syncWorking": "Synchronizing…",
+  "syncLast": "Last exchange with the server: {time}",
+  "@syncLast": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "syncNever": "No exchange with the server yet",
+  "syncEmpty": "Your actions will be listed here.",
+  "statePending": "Waiting to be sent",
+  "stateSending": "Being sent",
+  "stateConflict": "Needs your decision",
+  "stateRejected": "Refused by the server",
+  "stateDone": "Received by the server",
+  "stateDiscarded": "Set aside by you",
+  "actionAccept": "Mission accepted",
+  "actionStart": "Mission started",
+  "actionScan": "Code scanned",
+  "actionReportIssue": "Problem reported",
+  "actionProof": "Proof added",
+  "actionComplete": "Mission completed",
+  "conflictTitle": "The mission has changed",
+  "conflictBody": "You worked on {code} while the dispatcher changed it. Choose what counts.",
+  "@conflictBody": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "conflictYours": "Your work",
+  "conflictTheirs": "Dispatcher",
+  "conflictKeep": "Keep my work",
+  "conflictTake": "Use the dispatcher's version",
+  "conflictTakeNote": "Your actions stay in the history, marked as set aside. They are not sent.",
+  "conflictNoKeep": "Someone else has already completed this mission, so your work cannot replace theirs.",
+  "rejectedBody": "The server refused an action on {code}. You can send it again or set it aside.",
+  "@rejectedBody": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "sendAgain": "Send again",
+  "decide": "Decide",
+  "noticeAssigned": "New mission",
+  "noticeReassigned": "Given to someone else",
+  "noticeCancelled": "Mission cancelled",
+  "noticeUpdated": "Mission changed",
+  "mapNoPlaces": "No mission with an address on the map",
+  "mapNoPlacesBody": "Missions with a position appear here.",
+  "mapMe": "My position",
+  "mapNoMe": "Your position is not available. Check that location is on and allowed.",
+  "mapSave": "Save this area",
+  "mapSaving": "Saving the map: {percent}%",
+  "@mapSaving": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "mapSaved": "This area is available offline.",
+  "mapSaveFailed": "Part of the map could not be saved. Try again with a better network.",
+  "mapTooLarge": "Zoom in to save a smaller area.",
+  "pickingTitle": "Picking list",
+  "pickingEmpty": "Nothing to pick",
+  "pickingEmptyBody": "Lines of accepted orders appear here, sorted by aisle.",
+  "aisle": "Aisle {name}",
+  "@aisle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomsTitle": "Rooms",
+  "roomsEmpty": "No room to do",
+  "roomsEmptyBody": "Rooms with an open mission appear here, floor by floor.",
+  "floor": "Floor {name}",
+  "@floor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "appearance": "Colours",
+  "appearanceBody": "Applied to every screen at once.",
+  "themePetrol": "Petrol",
+  "themeCobalt": "Cobalt",
+  "themePlum": "Plum",
+  "themeBrick": "Brick",
+  "themeForest": "Forest",
+  "themeGraphite": "Graphite",
+  "themeCustom": "My colours",
+  "mainColour": "Main colour",
+  "accentColour": "Accent colour",
+  "hue": "Hue",
+  "strength": "Strength",
+  "lightness": "Lightness",
+  "brightness": "Light or dark",
+  "modeSystem": "Phone",
+  "modeLight": "Light",
+  "modeDark": "Dark",
+  "contrastNote": "Texts are adjusted to stay readable in full sun, whatever the colours.",
+  "language": "Language",
+  "languageSystem": "Same as the phone",
+  "trackingTitle": "Share my position during missions",
+  "trackingBody": "Recorded only while a mission is in progress. It stops as soon as the mission ends.",
+  "trackingOn": "Your position is being recorded for {code}.",
+  "@trackingOn": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "trackingBlocked": "The phone does not allow the position. Nothing is recorded.",
+  "trackingAskTitle": "Share your position?",
+  "trackingAskBody": "The dispatcher can follow this mission and send help faster. Your position is recorded only while a mission is in progress. You can change this at any time under More.",
+  "trackingYes": "Share during missions",
+  "trackingNo": "Do not share",
+  "trackingNotice": "Mission in progress",
+  "trackingNoticeBody": "Your position is recorded until the mission ends.",
+  "signOut": "Sign out",
+  "signOutTitle": "Sign out?",
+  "signOutClean": "Everything has been sent.",
+  "signOutUnsent": "{count, plural, one{1 action is not sent yet. It stays encrypted on this phone and is sent when you sign in here again.} other{{count} actions are not sent yet. They stay encrypted on this phone and are sent when you sign in here again.}}",
+  "@signOutUnsent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "unsent": "{count, plural, =0{Everything is sent} one{1 action to send} other{{count} actions to send}}",
+  "@unsent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pushOff": "Notifications with the app closed are off: this build has no Firebase configuration.",
+  "mockTitle": "Mock dispatcher",
+  "mockBody": "This build is not connected to Dispatcher AI. Use these buttons to play the dispatcher.",
+  "mockBadge": "Mock data",
+  "mockOffline": "Cut the network",
+  "mockNew": "Send a new mission",
+  "mockReassign": "Give the next mission to someone else",
+  "mockUrgent": "Make the next mission urgent",
+  "mockReset": "Start again with fresh missions",
+  "mockCodes": "Codes of this mission",
+  "mockNothing": "There is no open mission.",
+  "mockSent": "Done. Changes made offline arrive when the network is back."
+}
